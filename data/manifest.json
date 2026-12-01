@@ -1,5 +1,5 @@
 {
-  "started": "2026-11-30T07:48:10Z",
+  "started": "2026-12-01T08:37:58Z",
   "status": "partial",
   "notes": [],
   "pages": [
@@ -7,13 +7,13 @@
       "id": "jundiai-radares-campanha-2021",
       "url": "https://jundiai.sp.gov.br/noticias/2021/04/15/radares-instalados-no-municipio-integram-campanha-educativa-para-motoristas/",
       "family": "prefeitura",
-      "result": "falha ao baixar (HTTP 0: rede: <urlopen error timed out>)"
+      "result": "IA pausada (sem cota/chave): retoma quando renovar"
     },
     {
       "id": "dt-der-sp-radares-2026-10",
       "url": "https://diariodotransporte.com.br/2026/10/01/sao-paulo-homologa-seis-radares-fixos-em-cinco-rodovias-veja-os-quilometros-e-sentidos-de-fiscalizacao/amp/",
       "family": "imprensa",
-      "result": "IA pausada (sem cota/chave): retoma quando renovar"
+      "result": "IA pausada: será reprocessada na próxima execução"
     }
   ],
   "ai": {
@@ -32,6 +32,6 @@
   "pending_total": 0,
   "unofficial_total": 0,
   "unofficial_levels": {},
-  "finished": "2026-11-30T07:49:34Z",
+  "finished": "2026-12-01T08:38:34Z",
   "license": "Dados derivados do projeto Pardal e do OpenStreetMap sob a Open Database License (ODbL) 1.0. Atribuição obrigatória; redistribuição da base derivada deve manter a mesma licença."
 }
