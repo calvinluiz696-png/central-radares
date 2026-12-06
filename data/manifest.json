@@ -1,8 +1,8 @@
 {
-  "started": "2026-12-05T07:26:59Z",
+  "started": "2026-12-06T07:25:55Z",
   "status": "partial",
   "notes": [
-    "OpenStreetMap indisponível (HTTP 504: Gateway Timeout).",
+    "OpenStreetMap indisponível (HTTP 502: Bad Gateway).",
     "pendentes.csv e nao_oficiais.csv mantidos como estavam (OpenStreetMap indisponível nesta execução)."
   ],
   "pages": [
@@ -34,6 +34,6 @@
   "pending_total": 0,
   "unofficial_total": 0,
   "unofficial_levels": {},
-  "finished": "2026-12-05T07:27:54Z",
+  "finished": "2026-12-06T07:25:58Z",
   "license": "Dados derivados do projeto Pardal e do OpenStreetMap sob a Open Database License (ODbL) 1.0. Atribuição obrigatória; redistribuição da base derivada deve manter a mesma licença."
 }
