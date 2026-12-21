@@ -1,8 +1,8 @@
 {
-  "started": "2026-12-20T12:15:39Z",
+  "started": "2026-12-21T15:19:52Z",
   "status": "partial",
   "notes": [
-    "OpenStreetMap indisponível (HTTP 0: rede: <urlopen error [Errno 101] Network is unreachable>).",
+    "OpenStreetMap indisponível (HTTP 502: Bad Gateway).",
     "pendentes.csv e nao_oficiais.csv mantidos como estavam (OpenStreetMap indisponível nesta execução)."
   ],
   "pages": [
@@ -23,7 +23,7 @@
     "paused_reason": "gemini: sem chave (GEMINI_API_KEY); groq: sem chave (GROQ_API_KEY); cloudflare: sem chave (CLOUDFLARE_API_TOKEN); mistral: sem chave (MISTRAL_API_KEY)",
     "calls": {}
   },
-  "pardal_points": 5201,
+  "pardal_points": 5195,
   "stats": {
     "already_in_base": 0,
     "confirmed": 0,
@@ -34,6 +34,6 @@
   "pending_total": 0,
   "unofficial_total": 0,
   "unofficial_levels": {},
-  "finished": "2026-12-20T12:15:42Z",
+  "finished": "2026-12-21T15:19:55Z",
   "license": "Dados derivados do projeto Pardal e do OpenStreetMap sob a Open Database License (ODbL) 1.0. Atribuição obrigatória; redistribuição da base derivada deve manter a mesma licença."
 }
