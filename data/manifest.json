@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-26T13:01:45Z",
+  "started": "2026-12-27T13:15:59Z",
   "status": "partial",
   "notes": [],
   "pages": [
@@ -21,17 +21,19 @@
     "calls": {}
   },
   "pardal_points": 5195,
-  "osm_cameras": 156,
+  "osm_cameras": 269,
   "stats": {
-    "already_in_base": 128,
+    "already_in_base": 143,
     "confirmed": 0,
-    "unofficial": 0,
+    "unofficial": 92,
     "pending": 0
   },
   "confirmed_total": 0,
   "pending_total": 0,
-  "unofficial_total": 0,
-  "unofficial_levels": {},
-  "finished": "2026-12-26T13:01:47Z",
+  "unofficial_total": 92,
+  "unofficial_levels": {
+    "UNCONFIRMED": 92
+  },
+  "finished": "2026-12-27T13:16:02Z",
   "license": "Dados derivados do projeto Pardal e do OpenStreetMap sob a Open Database License (ODbL) 1.0. Atribuição obrigatória; redistribuição da base derivada deve manter a mesma licença."
 }
