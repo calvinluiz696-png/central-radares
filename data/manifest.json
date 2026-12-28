@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-27T13:15:59Z",
+  "started": "2026-12-28T16:38:32Z",
   "status": "partial",
   "notes": [],
   "pages": [
@@ -20,20 +20,20 @@
     "paused_reason": "gemini: sem chave (GEMINI_API_KEY); groq: sem chave (GROQ_API_KEY); cloudflare: sem chave (CLOUDFLARE_API_TOKEN); mistral: sem chave (MISTRAL_API_KEY)",
     "calls": {}
   },
-  "pardal_points": 5195,
+  "pardal_points": 5104,
   "osm_cameras": 269,
   "stats": {
-    "already_in_base": 143,
+    "already_in_base": 138,
     "confirmed": 0,
-    "unofficial": 92,
+    "unofficial": 97,
     "pending": 0
   },
   "confirmed_total": 0,
   "pending_total": 0,
-  "unofficial_total": 92,
+  "unofficial_total": 97,
   "unofficial_levels": {
-    "UNCONFIRMED": 92
+    "UNCONFIRMED": 97
   },
-  "finished": "2026-12-27T13:16:02Z",
+  "finished": "2026-12-28T16:38:35Z",
   "license": "Dados derivados do projeto Pardal e do OpenStreetMap sob a Open Database License (ODbL) 1.0. Atribuição obrigatória; redistribuição da base derivada deve manter a mesma licença."
 }
